@@ -36,6 +36,18 @@ var map = L.map('map', {
 });
 ```
 
+You can replace the zoom level display with a dropdown or a radio panel:
+
+```javascript
+var map = L.map('map', {
+  zoominfoControl: true,
+  zoomControl: false,
+  zoominfoOptions: { display: 'dropdown' }, // or { display: 'radios' }
+  zoom: 12,
+  center: [-15.597821, -56.094979]
+});
+```
+
 ## License
 [![license](https://img.shields.io/github/license/flaviocarmo/leaflet.zoominfo.svg)](LICENSE)
 

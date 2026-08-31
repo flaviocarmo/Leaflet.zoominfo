@@ -122,3 +122,33 @@
 .leaflet-oldie .leaflet-control-zoominfo-out {
   *zoom: expression( this.runtimeStyle['zoom'] = '1', this.innerHTML = '-');
 }
+
+/* Zoominfo dropdown/radios */
+.leaflet-control-zoominfo {
+  position: relative;
+}
+.leaflet-control-zoominfo-info.leaflet-control-zoominfo-dropdown,
+.leaflet-control-zoominfo-info.leaflet-control-zoominfo-radios {
+  position: absolute;
+  left: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  margin-left: 4px;
+  width: auto;
+  height: auto;
+  min-width: 40px;
+  padding: 4px;
+}
+.leaflet-control-zoominfo-dropdown {
+  display: block;
+  width: 100%;
+  margin: 0;
+}
+.leaflet-control-zoominfo-radios-body {
+  line-height: 22px;
+  text-align: left;
+}
+.leaflet-control-zoominfo-radios-body label {
+  display: block;
+  cursor: pointer;
+}
